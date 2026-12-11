@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#12031A">
+<meta name="title-tr" content="ZarXY – Destek">
+<meta name="title-en" content="ZarXY – Support">
+<title>ZarXY – Destek</title>
+<link rel="icon" href="favicon.png">
+<!-- Bu dosya site/build.mjs ile üretilir; elle değiştirmeyin. -->
+<style>
+:root{--bg:#12031A;--card:#1F0829;--ink:#F8ECFB;--mute:#B59AC2;--pink:#FF2DAA;--violet:#9D4DFF;--line:#3A1649}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:env(safe-area-inset-top) 16px 40px}
+main{max-width:740px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 6px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:900;font-size:20px;color:var(--ink);text-decoration:none}
+.brand img{width:32px;height:32px;border-radius:8px}
+.x{color:var(--pink)}.y{color:var(--violet)}
+.lang{display:flex;gap:4px}
+.lang button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:5px 10px;border-radius:999px;font:600 13px/1.2 inherit;cursor:pointer}
+.lang button.on{background:var(--pink);border-color:var(--pink);color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 18px}
+nav a{color:var(--mute);text-decoration:none;font-size:14px;font-weight:600;padding:5px 10px;border-radius:999px;border:1px solid transparent}
+nav a.on{color:var(--ink);border-color:var(--line);background:var(--card)}
+article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 10px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+.date{color:var(--mute);font-size:14px;margin:0 0 14px}
+h2{font-size:17px;margin:22px 0 4px}
+p,ol{margin:0 0 12px}
+li{margin-bottom:4px}
+a{color:var(--pink)}
+.hero{text-align:center;padding:10px 0 4px}
+.hero img{border-radius:22px}
+.hero h1{font-size:40px;margin:10px 0 6px}
+.lead{font-size:17px;color:var(--ink)}
+.soon{color:var(--mute)}
+.cards{display:grid;gap:12px;margin:18px 0 14px}
+@media(min-width:640px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px}
+.card p{color:var(--mute);font-size:14px;margin:6px 0 0}
+footer{color:var(--mute);font-size:13px;text-align:center;margin-top:22px}
+[hidden]{display:none!important}</style>
+</head>
+<body>
+<main>
+<header>
+  <a class="brand" href="index.html"><img src="favicon.png" alt=""><span>Zar<span class="x">X</span><span class="y">Y</span></span></a>
+  <div class="lang"><button type="button" value="tr">TR</button><button type="button" value="en">EN</button></div>
+</header>
+<div data-l="tr">
+<nav><a href="index.html">Ana sayfa</a><a href="gizlilik.html">Gizlilik</a><a href="kosullar.html">Koşullar</a><a href="hesap-silme.html">Hesap silme</a><a href="destek.html" class="on">Destek</a></nav>
+<article><h1>Destek</h1>
+
+<p>Soru, öneri ya da sorunların için bize yaz: <a href="mailto:46rukstudios@gmail.com?subject=ZarXY%20destek">46rukstudios@gmail.com</a>.
+Genellikle 1–2 iş günü içinde dönüyoruz.</p>
+<h2>Birini şikayet etmek</h2>
+<p>Eşleşme kartındaki <b>Şikayet et / Engelle</b> bağlantısını ya da sohbetteki <b>•••</b> menüsünü kullan. Şikayet ettiğin kişi
+hemen engellenir; şikayetler 24 saat içinde incelenir.</p>
+<h2>Acil durum</h2>
+<p>Kendini tehlikede hissediyorsan önce <b>112</b>'yi ara. Türkiye'de KADES uygulaması ve ALO 183 de 7/24 ulaşılabilir.</p>
+<h2>Sık sorulanlar</h2>
+<p><b>Neden zar atamıyorum?</b> Zar atmak için e-postanı doğrulaman ve en az bir fotoğraf eklemen gerekir. Günlük atış hakkın
+ya da sepetin dolmuş olabilir; sepetteki kombinasyonlar 7 gün sonra kendiliğinden çıkar, basılı tutarak da çıkarabilirsin.</p>
+<p><b>Fotoğrafım neden görünmüyor?</b> Her fotoğraf moderatör onayından sonra görünür. Reddedilirse uygulamada nedenini görürsün.</p>
+<p><b>Mavi tik nasıl alınır?</b> Profil → <b>Profilini doğrula</b>: istenen hareketi yaparak selfie çek; ekibimiz fotoğraflarınla karşılaştırır.</p>
+<p><b>Şifremi unuttum.</b> Giriş ekranındaki <b>Şifremi unuttum</b> ile e-postana kod gönderilir.</p>
+<p><b>Hesabımı nasıl silerim?</b> <a href="hesap-silme.html">Hesap silme</a> sayfasına bak.</p>
+</article>
+<footer>© 2026 46RUK Studios · ZarXY yalnızca 18 yaş ve üzeri içindir.</footer>
+</div>
+<div data-l="en" hidden>
+<nav><a href="index.html">Home</a><a href="gizlilik.html">Privacy</a><a href="kosullar.html">Terms</a><a href="hesap-silme.html">Delete account</a><a href="destek.html" class="on">Support</a></nav>
+<article><h1>Support</h1>
+
+<p>For questions, suggestions or problems, write to us: <a href="mailto:46rukstudios@gmail.com?subject=ZarXY%20support">46rukstudios@gmail.com</a>.
+We usually reply within 1–2 business days.</p>
+<h2>Reporting someone</h2>
+<p>Use the <b>Report / Block</b> link on a match card or the <b>•••</b> menu in a chat. Anyone you report is blocked right away;
+reports are reviewed within 24 hours.</p>
+<h2>Emergency</h2>
+<p>If you feel in danger, call your local emergency number first (<b>112</b> in Türkiye and Europe).</p>
+<h2>FAQ</h2>
+<p><b>Why can’t I roll?</b> You need to verify your email and add at least one photo. You may also be out of daily rolls or your
+basket may be full; combinations leave your basket after 7 days, or you can press and hold one to remove it.</p>
+<p><b>Why isn’t my photo showing?</b> Every photo becomes visible after a moderator approves it. If it’s rejected, the app shows why.</p>
+<p><b>How do I get the blue tick?</b> Profile → <b>Verify your profile</b>: take a selfie doing the requested pose; our team compares it with your photos.</p>
+<p><b>I forgot my password.</b> Use <b>Forgot password</b> on the sign-in screen and we’ll email you a code.</p>
+<p><b>How do I delete my account?</b> See the <a href="hesap-silme.html">account deletion</a> page.</p>
+</article>
+<footer>© 2026 46RUK Studios · ZarXY is for ages 18 and over only.</footer>
+</div>
+</main>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search).get('lang'),s=null;
+  try{s=localStorage.getItem('zarxy.siteLang')}catch(e){}
+  var l=q||s||((navigator.languages||[navigator.language||'en']).some(function(x){return /^tr/i.test(x)})?'tr':'en');
+  function set(l){
+    if(l!=='tr'&&l!=='en')l='en';
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-l]').forEach(function(e){e.hidden=e.getAttribute('data-l')!==l});
+    document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.value===l)});
+    document.title=document.querySelector('meta[name="title-'+l+'"]').content;
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){try{localStorage.setItem('zarxy.siteLang',b.value)}catch(e){}set(b.value)}});
+  set(l);
+})();</script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#12031A">
+<meta name="title-tr" content="ZarXY – İki zar at, aynı kombinasyonu atanla tanış">
+<meta name="title-en" content="ZarXY – Roll two dice, meet whoever rolls the same">
+<title>ZarXY – İki zar at, aynı kombinasyonu atanla tanış</title>
+<link rel="icon" href="favicon.png">
+<!-- Bu dosya site/build.mjs ile üretilir; elle değiştirmeyin. -->
+<style>
+:root{--bg:#12031A;--card:#1F0829;--ink:#F8ECFB;--mute:#B59AC2;--pink:#FF2DAA;--violet:#9D4DFF;--line:#3A1649}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:env(safe-area-inset-top) 16px 40px}
+main{max-width:740px;margin:0 auto}
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:16px 0 6px}
+.brand{display:flex;align-items:center;gap:8px;font-weight:900;font-size:20px;color:var(--ink);text-decoration:none}
+.brand img{width:32px;height:32px;border-radius:8px}
+.x{color:var(--pink)}.y{color:var(--violet)}
+.lang{display:flex;gap:4px}
+.lang button{border:1px solid var(--line);background:var(--card);color:var(--ink);padding:5px 10px;border-radius:999px;font:600 13px/1.2 inherit;cursor:pointer}
+.lang button.on{background:var(--pink);border-color:var(--pink);color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 18px}
+nav a{color:var(--mute);text-decoration:none;font-size:14px;font-weight:600;padding:5px 10px;border-radius:999px;border:1px solid transparent}
+nav a.on{color:var(--ink);border-color:var(--line);background:var(--card)}
+article{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px 22px 10px}
+h1{font-size:26px;line-height:1.25;margin:0 0 4px}
+.date{color:var(--mute);font-size:14px;margin:0 0 14px}
+h2{font-size:17px;margin:22px 0 4px}
+p,ol{margin:0 0 12px}
+li{margin-bottom:4px}
+a{color:var(--pink)}
+.hero{text-align:center;padding:10px 0 4px}
+.hero img{border-radius:22px}
+.hero h1{font-size:40px;margin:10px 0 6px}
+.lead{font-size:17px;color:var(--ink)}
+.soon{color:var(--mute)}
+.cards{display:grid;gap:12px;margin:18px 0 14px}
+@media(min-width:640px){.cards{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:14px}
+.card p{color:var(--mute);font-size:14px;margin:6px 0 0}
+footer{color:var(--mute);font-size:13px;text-align:center;margin-top:22px}
+[hidden]{display:none!important}</style>
+</head>
+<body>
+<main>
+<header>
+  <a class="brand" href="index.html"><img src="favicon.png" alt=""><span>Zar<span class="x">X</span><span class="y">Y</span></span></a>
+  <div class="lang"><button type="button" value="tr">TR</button><button type="button" value="en">EN</button></div>
+</header>
+<div data-l="tr">
+<nav><a href="index.html" class="on">Ana sayfa</a><a href="gizlilik.html">Gizlilik</a><a href="kosullar.html">Koşullar</a><a href="hesap-silme.html">Hesap silme</a><a href="destek.html">Destek</a></nav>
+<article>
+
+<div class="hero">
+  <img src="logo.png" alt="" width="96" height="96">
+  <h1>Zar<span class="x">X</span><span class="y">Y</span></h1>
+  <p class="lead">İki zar at, kombinasyonun sepete girsin. Aynı zarı atan biri çıkınca ikinize de soralım: beğendiniz mi?
+  İkiniz de evet derseniz sohbet açılır.</p>
+  <p class="soon">Çok yakında App Store ve Google Play'de.</p>
+</div>
+<div class="cards">
+  <div class="card"><b>🎲 İki zarı at</b><p>Gelen kombinasyon (örneğin 4-6) zar sepetine girer. Sıra önemli değil; toplam 21 kombinasyon var.</p></div>
+  <div class="card"><b>💗 Aynı zarı atanla eşleş</b><p>Tercihlerine uyan biri sepetindeki kombinasyonu atarsa eşleşirsiniz. İkiniz de beğenirseniz sohbet açılır.</p></div>
+  <div class="card"><b>🛡️ Güvenlik önce gelir</b><p>Yalnızca 18 yaş ve üstü. Her fotoğraf incelenir; selfie ile mavi tik; tek dokunuşla şikayet ve engelleme.</p></div>
+</div>
+</article>
+<footer>© 2026 46RUK Studios · ZarXY yalnızca 18 yaş ve üzeri içindir.</footer>
+</div>
+<div data-l="en" hidden>
+<nav><a href="index.html" class="on">Home</a><a href="gizlilik.html">Privacy</a><a href="kosullar.html">Terms</a><a href="hesap-silme.html">Delete account</a><a href="destek.html">Support</a></nav>
+<article>
+
+<div class="hero">
+  <img src="logo.png" alt="" width="96" height="96">
+  <h1>Zar<span class="x">X</span><span class="y">Y</span></h1>
+  <p class="lead">Roll two dice and your combination goes into your basket. When someone rolls the same, we ask you both:
+  do you like each other? If you both say yes, a chat opens.</p>
+  <p class="soon">Coming soon to the App Store and Google Play.</p>
+</div>
+<div class="cards">
+  <div class="card"><b>🎲 Roll two dice</b><p>Your combination (for example 4-6) goes into your dice basket. Order doesn’t matter; there are 21 combinations.</p></div>
+  <div class="card"><b>💗 Match with whoever rolls the same</b><p>If someone who fits your preferences rolls a combination in your basket, you match. If you both like each other, a chat opens.</p></div>
+  <div class="card"><b>🛡️ Safety first</b><p>18+ only. Every photo is reviewed; selfie verification with a blue tick; report and block with one tap.</p></div>
+</div>
+</article>
+<footer>© 2026 46RUK Studios · ZarXY is for ages 18 and over only.</footer>
+</div>
+</main>
+<script>
+(function(){
+  var q=new URLSearchParams(location.search).get('lang'),s=null;
+  try{s=localStorage.getItem('zarxy.siteLang')}catch(e){}
+  var l=q||s||((navigator.languages||[navigator.language||'en']).some(function(x){return /^tr/i.test(x)})?'tr':'en');
+  function set(l){
+    if(l!=='tr'&&l!=='en')l='en';
+    document.documentElement.lang=l;
+    document.querySelectorAll('[data-l]').forEach(function(e){e.hidden=e.getAttribute('data-l')!==l});
+    document.querySelectorAll('.lang button').forEach(function(b){b.classList.toggle('on',b.value===l)});
+    document.title=document.querySelector('meta[name="title-'+l+'"]').content;
+  }
+  document.querySelectorAll('.lang button').forEach(function(b){b.onclick=function(){try{localStorage.setItem('zarxy.siteLang',b.value)}catch(e){}set(b.value)}});
+  set(l);
+})();</script>
+</body>
+</html>
